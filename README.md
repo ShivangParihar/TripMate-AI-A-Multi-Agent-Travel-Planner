@@ -83,6 +83,7 @@ pip install -r requirements.txt
 Start the FastAPI server:
 
 ```bash
+conda activate travel
 python app.py
 ```
 
